@@ -10,13 +10,7 @@ logs
 *.log
 npm-debug.log*
 
-# OS files
-.DS_Store
-Thumbs.db
 
-# Build folders
-dist/
-build/
 
 # Frontend specific
 frontend/node_modules/
