@@ -122,7 +122,7 @@ function SignIn() {
           </div>
         </div>
 
-        <div className='text-right mb-4 text-[#9D4EDD] font-medium cursor-pointer' onClick={()=>navigate("forgot-password")}>
+        <div className='text-right mb-4 text-[#9D4EDD] font-medium cursor-pointer' onClick={()=>navigate("/forgot-password")}>
           Forgot password?
         </div>
 
