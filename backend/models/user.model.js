@@ -20,7 +20,20 @@ const userSchema=new mongoose.Schema({
         type:String,
         enum:["user","owner","delivery_boy"],
         required:true
+    },
+    resetOtp:{
+        type:String,
+        default:false
+    },
+    isOtpVerified:{
+        type:Boolean,
+        default:false
+    },
+    otpExpires:{
+        type:Date
     }
+
+
 },{timestamps:true});
 
 const User=mongoose.model("User",userSchema);
